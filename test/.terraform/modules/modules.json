@@ -1,1 +1,1 @@
-{"Modules":[{"Key":"","Source":"","Dir":"."},{"Key":"ec2_instance","Source":"./modules/ec2","Dir":"modules/ec2"},{"Key":"aws_s3_bucket","Source":"./modules/s3","Dir":"modules/s3"}]}
+{"Modules":[{"Key":"ec2_instance","Source":"./modules/ec2","Dir":"modules/ec2"},{"Key":"aws_s3_bucket","Source":"./modules/s3","Dir":"modules/s3"},{"Key":"","Source":"","Dir":"."}]}
